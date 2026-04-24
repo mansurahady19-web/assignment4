@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>responsive css</title>
+     <link rel="stylesheet" href="responsive.style.css">
+</head>
+<body>
+    <header>
+    
+        <h1>
+            My Responsive Website
+        </h1>
+        <p>Works on mobile, tablet, and also desktop</p>
+
+</header>
+    <nav>
+        <h2>
+        <a href="about">About Me</a>
+        <a href="projects">Projects</a>
+        <a href="skills">Skills</a>
+        <a href="contact"> Contact </a>
+        </h2>
+    </nav>
+    <div class="container">
+        <main class="main-content">
+            <h2> Welcome</h2>         
+             <p>
+            This is simple responsive layout.
+            </p>
+            <div id ="about">
+            <img src= " https://img.freepik.com/premium-vector/cute-woman-avatar-profile-vector-illustration_1058532-14546.jpg?w=2000" alt="Profile Picture" height=200 width=100>
+              <a href="about" target="-blank">view profile</a> 
+  <h2>About me </h2>
+  <p>I am <b>MANSURA</b>. I am completed <b> Bsc-computer science</b> with 82%
+        now i am a full stack developer.I am good learner to each and every project. Frontend development
+        focuses on the user-facing part of the application. Common technologies include HTML for structure, CSS
+        for styling, and JavaScript for interactivity. Popular frameworks and libraries such as React.js,
+        Angular, and Bootstrap help create responsive, dynamic interfaces. Backend development handles server-side logic,
+        database operations, and API integrations.Common languages include Node.js, Python, Java, PHP, and frameworks like Express, Django, Spring Boot, and
+        Laravel. The backend ensures secure data handling, request processing, and integration with storage
+        systems. Databases are essential for storing and retrieving data. Full stack developers work with both SQL
+        databases (MySQL, PostgreSQL) and NoSQL databases (MongoDB). They design efficient schemas and optimize
+        queries for performance.Popular stacks combine these technologies for rapid development:
+       1. MERN: MongoDB, Express, React, Node.js
+       2. MEAN: MongoDB, Express, Angular, Node.js
+       3. LAMP: Linux, Apache, MySQL, PHP
+       4. Django Stack: Django, Python, MySQL.</p>
+        <button>Let's chat!</button>
+        </div>
+  <div id="project">
+            <div class="cards">
+ <div class="card">
+
+    <h2><b>Porfolio webpages</b></h2><br>
+        <p>About myself. This is my personal information are
+            created by webpages using html and ccs. This is my personal information about my details are explained in
+            this project, some of my details are given below:<br>
+            1.Name: Mansura<br>
+            2.Email: mansura@gmail.com<br>
+            3.Phone: 1234567890<br>
+        </p>
+    <p>On desktop you see tree cards in row.
+        On tablet you see two cards in row.
+        On  mobile you see one card i a row.</p>
+    <a href="about myself">view project</a>
+    </div>
+<div class="card">
+    <h2> <b> Hotel App</b></h2>
+        <p>This app was styled by html and css.So menu card menus are created to usage of customer understaning to easy
+            way to books the many dishes </p>
+        <tr>
+            <td>1.Indian food</td>
+            <td>2.Multi cusine</td>
+            <td>3.Chines food</td>
+            <td>4.Northern food</td>
+        </tr>
+        <a href="Hotel app" target="-blank">view project</a>
+   <p> layout usees css Flex and Grid for easy responsiveness.</p>
+</div>
+<div class="card">
+    <h2><b>Course Details</b></h2>
+        <p>This project is detailing about the degree. This project is created by html and css.
+            So this project is about the degree details are given below:<br>
+        <tr>
+            <td>1.Bachelor of Engineering</td>
+            <td>2.Bachelor of arts and science</td>
+            <td>3.Bachelor of Nursing</td>
+            </tr>
+            </p>
+        <a href="Course details" target="-blank">view project</a>
+
+    <a href="projects" target="-blank"></a> 
+
+</div>
+</div>
+</div>
+    </main>
+    <div id="skills"></div>
+            <h1><b>Skills</b></h1>
+          <button>HTML</button>
+        <button>CSS</button>
+        <button>JavaScript</button>
+        <button>Python</button>
+            </div>
+        <a href="skills" target="-blank"></a> 
+    </div>
+    <footer>
+        <div id="contact">
+    <h1><b>Contact</b></h1>
+    <h1><i>Registraion Form</i></h1>
+    <form class= "contact-form">
+        <label for=""> <span>*</span> Name:</label>
+        <input type="text" required placeholder="Enter your name"><br>
+        <label for=""> <span>*</span>Last Name:</label>
+        <input type="text" required><br>
+        <label for=""> <span>*</span> Email:</label>
+        <input type="email" required pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" placeholder="abcd@gmail.com"><br>
+        <label for=""> <span>*</span>Password:</label>
+        <input type="password" required pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+            title="8 char it must caps&small letter&1 special char"><br>
+        <label for=""> <span>*</span>Confirm Password:</label>
+        <input type="password" required pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"><br>
+        <label for=""> <span>*</span>Gender:</label>
+        <input type="radio" name="gender" value="male">Male
+        <input type="radio" name="gender" value="female">Female<br><br> <label for=""> <span>*</span>Mobile.no:</label>
+        <input type="number" required pattern="/d{10}" minlength="10" maxlength="10" placeholder="123456xxxx"><br>
+        <label for=""> <span>*</span>Date of Birth:</label>
+        <input type="date" required><br>
+        <label for=""> <span>*</span>Address:</label>
+        <textarea rows="4" cols="30"></textarea><br>
+        <label for=""> City:</label>
+        <input type="text">
+        <label for=""> State:</label>
+        <input type="text"><br>
+        <label for=""> <span>*</span>Pin Code:</label><br>
+        <input type="number" required><br>
+        <label for=""> <span>*</span>Country:</label>
+        <input type="checkbox">India
+        <input type="checkbox"> Foreigner <br>
+        <label for=""> Languages Known:</label>
+        <input type="checkbox"> Hindi
+        <input type="checkbox">Tamil
+        <input type="checkbox"> English<br>
+        <label>
+            <select name="Qualification">
+                <option value="highschool">High School</option>
+                <option value="bachelor">Bachelor's Degree</option>
+                <option value="master">Master's Degree</option>
+                <option value="phd">PhD</option>
+            </select>
+        </label>
+        <label for=""> Select course:</label>
+        <select name="course">
+            <option value="webdev">Web Development</option>
+            <option value="datascience">Data Science</option>
+            <option value="fullstack">Full stack development</option>
+            <option value="ai">Artificial Intelligence</option>
+        </select>
+        <br>
+        <label for="">Upload your resume:</label>
+        <input type="file"> <br>
+        <label>LinkedIn Profile:</label>
+        <input type="url" placeholder="https://www.abc.com"><br>
+        <button type="submit" value="sign up">Submit</button>
+        <button type="reset" value="reset">Reset</button>
+        <a href="contact" target="-blank"></a> 
+</div>
+<div class="logo">
+    <p>
+        coprights;2026 My Responsive Website.<br>
+            All rights reserved.<br>
+        Contact: info@mansura.com<br>
+    <a href="tel:+91-8765476696">
+        Call us: +91-8765476696</a>
+    </p>  
+    </div>
+    <div>
+        <aside class="sidebar">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.z3JWNGeUG9UnBuErrriUqwHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="facebook" height=30 width=30>
+        <img src="https://nnmedia.nation.africa/uploads/2019/04/WhatsApp-logo-1320x740.jpg" alt="whatsapp" height=30 width=30>
+        </aside>
+        
+    </div>
+</footer>
+</body>
+</html>
